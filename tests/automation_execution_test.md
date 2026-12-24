@@ -24,7 +24,7 @@
 
 
 
-오후 자동 갱신 테스트 대기
+TEST_06_4_SCHEDULED_UPDATE_SUCCESS
 
 
 
