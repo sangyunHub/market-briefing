@@ -1,5 +1,5 @@
 <!-- 자동화 작성 규칙 v1.0
-- 파일명: YYYY-MM-DD.md (한국시간 실행일 기준). 경로: market-briefing/YYYY/MM/YYYY-MM-DD.md.
+- 파일명: YYYY-MM-DD.md (한국시간 실행일 기준). 경로: daily/YYYY/MM/YYYY-MM-DD.md.
 - 최초 생성 시 {{REPORT_DATE}}를 실행일로 치환한다. 기존 파일은 반드시 읽은 후 갱신한다.
 - 오전 07:00: 직전 미국 현지 거래일의 실제 마감 여부를 확인하고 AUTO_MORNING 영역만 수정한다. 미국 신규 마감이 없으면 건너뛴다.
 - 오후 17:00: 한국 실제 거래일인지 확인하고 AUTO_EVENING 영역만 수정한다. 휴장일에는 건너뛴다.
