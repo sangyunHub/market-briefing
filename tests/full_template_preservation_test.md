@@ -202,6 +202,7 @@
 ## 금일 반성할 내용
 
 <!-- 사용자 직접 작성. AI 작성 제외. 빈칸 유지. -->
+TEST05_MANUAL_REFLECTION_KEEP_20261225
 <!-- MANUAL_08_END -->
 
 <!-- AUTO_EVENING_09_START -->
@@ -229,7 +230,7 @@
 
 | 순번 | 섹터 | 종목명 | 금일상황 | 내일 대응전략 |
 |---|---|---|---|---|
-|  |  |  |  |  |
+|  | 테스트섹터 | TEST05_MANUAL_STOCK | 테스트 보유 | TEST05_MANUAL_HOLDINGS_KEEP |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
