@@ -137,6 +137,7 @@
 ## 오늘 시장 한줄 평
 
 <!-- 작성 공간 -->
+TEST05_AUTO_UPDATE_SUCCESS
 <!-- AUTO_EVENING_02_END -->
 
 <!-- AUTO_EVENING_03_START -->
