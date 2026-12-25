@@ -2,7 +2,7 @@
 
 ## 1. 실행 환경
 
-- 실행 시각: 매일 17:00 KST
+- 실행 시각: 매일 20:00 KST
 - 시간대: Asia/Seoul
 - Repository: sangyunHub/market-briefing
 - Branch: main
